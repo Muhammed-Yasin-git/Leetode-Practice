@@ -16,6 +16,6 @@ let longestCommonPrefix = function (strs) {
   return prefix;
 };
 
-let strs = ["flower", "flow", "flight"];
+let strs = ["flower", "flow"];
 
 console.log(longestCommonPrefix(strs))
