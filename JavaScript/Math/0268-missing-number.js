@@ -13,6 +13,6 @@ let missingNumber = function (nums) {
 };
 
 
-let nums = [3,0,1]
+let nums = [2,4,0,1]
 
 console.log(missingNumber(nums))
